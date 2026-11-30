@@ -19,9 +19,13 @@ Technical Toolkit
 Selected Projects
 
 Project	Focus
+
 UK Retail Intelligence	Retail performance, financial KPIs, SQL and Power BI
+
 Protein Structure Distance Metrics	MSc dissertation, computational biology and statistical analysis
+
 Evaluation of Generative AI in Structural Biology	AlphaFold evaluation, data pipelines and interactive visualisation
+
 Kitabe	Emotion-based book recommendation and full-stack development
 
 Education
