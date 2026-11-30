@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**vidhiagarwal2510/vidhiagarwal2510** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m Vidhi Agarwal 👋
 
-Here are some ideas to get you started:
+Data Analytics | Data Science | Artificial Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MSc Advanced Data Science and Artificial Intelligence graduate from the University of Liverpool, based in the United Kingdom.
+
+My interests lie in transforming complex data into meaningful insights, developing analytical solutions and evaluating machine learning and AI systems.
+
+Technical Toolkit
+
+* Programming: Python, SQL, R
+* Data Analytics: Pandas, NumPy, Excel
+* Visualisation: Power BI, Tableau, Matplotlib, Plotly
+* Machine Learning: Scikit-learn, Statistical Analysis
+* Databases: MySQL, MongoDB, Firebase
+* Development: Git, GitHub, Flask, Jupyter Notebook
+
+Selected Projects
+
+Project	Focus
+UK Retail Intelligence	Retail performance, financial KPIs, SQL and Power BI
+Protein Structure Distance Metrics	MSc dissertation, computational biology and statistical analysis
+Evaluation of Generative AI in Structural Biology	AlphaFold evaluation, data pipelines and interactive visualisation
+Kitabe	Emotion-based book recommendation and full-stack development
+
+Education
+
+* MSc Advanced Data Science and Artificial Intelligence — University of Liverpool
+* Bachelor’s Degree in Engineering
+
+Currently
+
+* Exploring real-world applications of data analytics and artificial intelligence.
+* Strengthening my technical and commercial analytical skills.
+* Open to graduate, junior and internship opportunities in Data Analytics and Data Science across the UK.
+
+Connect with Me
+
+📍 Liverpool, United Kingdom
+
+LinkedIn: https://www.linkedin.com/in/vidhi-agarwal-23664621b
