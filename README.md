@@ -26,8 +26,8 @@ Kitabe	Emotion-based book recommendation and full-stack development
 
 Education
 
-* MSc Advanced Data Science and Artificial Intelligence — University of Liverpool
-* Bachelor’s Degree in Engineering
+* MSc Advanced Data Science and Artificial Intelligence — University of Liverpool, United Kingdom 
+* Bachelor’s Degree in computer science engineering with specialisation in AI & ML - Karnavati University, Ahmedabad, India
 
 Currently
 
@@ -36,6 +36,8 @@ Currently
 * Open to graduate, junior and internship opportunities in Data Analytics and Data Science across the UK.
 
 Connect with Me
+
+📩 vidhiagarwal251002@gmail.com
 
 📍 Liverpool, United Kingdom
 
